@@ -629,14 +629,14 @@
               { key: 'launchAngle', label: 'Sudut Elevasi Luncur (θ₀)', min: 30, max: 70, step: 5, default: 50, unit: '°',
                 explain: 'Sudut elevasi mengatur ketinggian puncak dan jangkauan mendatar R lintasan pusat massa.' },
               { key: 'blastPower', label: 'Energi Ledakan Internal', min: 0, max: 100, step: 10, default: 65, unit: '%',
-                explain: 'Memperbesar energi ledakan internal mendorong pecahan A dan B terpental lebih jauh berlawanan arah, namun posisi rata-rata berbobot massa r⃗_CM = (m_A r⃗_A + m_B r⃗_B)/M tetap menempel tepat pada garis parabola putus-putus!' },
+                explain: 'Memperbesar energi ledakan internal mendorong pecahan A dan B terpental lebih jauh berlawanan arah, namun posisi rata-rata berbobot massa r_CM = (m_A r_A + m_B r_B)/M tetap menempel tepat pada garis parabola putus-putus!' },
               { key: 'massRatio', label: 'Fraksi Massa Pecahan A (m_A / M)', min: 0.2, max: 0.8, step: 0.1, default: 0.5, unit: '',
                 explain: 'Jika m_A = m_B (0.5) dan pecahan A jatuh di 2R, maka pecahan B harus jatuh tepat di titik peluncuran (0) agar pusat massa tetap mendarat di R!' }
             ],
             conceptTitle: 'Pusat Massa Sistem Banyak Partikel',
             conceptHtml: `
-              <p><strong>Pusat massa (CM)</strong> adalah posisi rata-rata berbobot massa dari seluruh partikel dalam sistem: <strong>r⃗_CM = (1/M) Σ m_i r⃗_i</strong>.</p>
-              <p>Hukum Kedua Newton untuk sistem partikel menyatakan: <strong>ΣF⃗_ext = M a⃗_CM</strong>. Gaya internal (seperti gaya ledakan proyektil di udara) saling meniadakan berpasangan.</p>
+              <p><strong>Pusat massa (CM)</strong> adalah posisi rata-rata berbobot massa dari seluruh partikel dalam sistem: <strong>r_CM = (1/M) Σ m_i r_i</strong>.</p>
+              <p>Hukum Kedua Newton untuk sistem partikel menyatakan: <strong>ΣF_ext = Ma_CM</strong>. Gaya internal (seperti gaya ledakan proyektil di udara) saling meniadakan berpasangan.</p>
               <p>Oleh karena itu, setelah proyektil meledak menjadi beberapa pecahan, <strong>pusat massa seluruh pecahan tetap menempuh lintasan parabola identik</strong> seolah-olah tidak pernah terjadi ledakan.</p>
             `
           },
