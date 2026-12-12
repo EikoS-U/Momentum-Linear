@@ -437,15 +437,15 @@
             ],
             conceptTitle: 'Sistem Terisolasi & Kekekalan Momentum',
             conceptHtml: `
-              <p><strong>Momentum linear</strong> didefinisikan sebagai perkalian massa dan vektor kecepatan: <strong>p⃗ = m v⃗</strong> (satuan kg·m/s). Ketika dua benda dalam <em>sistem terisolasi</em> berinteraksi, gaya internal membentuk pasangan aksi-reaksi (<strong>F⃗₁₂ = -F⃗₂₁</strong>).</p>
-              <p>Pada pemanah yang berdiri di atas es licin, gaya gravitasi dan gaya normal saling meniadakan secara vertikal, sementara gaya luar horizontal bernilai nol. Akibatnya, momentum horizontal total sistem tetap konstan (<strong>Δp⃗_tot = 0</strong>).</p>
+              <p><strong>Momentum linear</strong> didefinisikan sebagai perkalian massa dan vektor kecepatan: <strong>p = m v</strong> (satuan kg·m/s). Ketika dua benda dalam <em>sistem terisolasi</em> berinteraksi, gaya internal membentuk pasangan aksi-reaksi (<strong>F₁₂ = -F₂₁</strong>).</p>
+              <p>Pada pemanah yang berdiri di atas es licin, gaya gravitasi dan gaya normal saling meniadakan secara vertikal, sementara gaya luar horizontal bernilai nol. Akibatnya, momentum horizontal total sistem tetap konstan (<strong>Δp_tot = 0</strong>).</p>
               <p>Meskipun momentum total tetap nol sebelum dan sesudah tembakan, <strong>energi kinetik sistem bertambah</strong> karena energi potensial elastis dari busur yang terentang berubah menjadi energi kinetik panah dan pemanah.</p>
             `
           },
           {
             id: '1b',
             title: 'Uji Tabrak & Airbag (Impuls & Gaya)',
-            tagline: 'Teorema Impuls-Momentum (I⃗ = Δp⃗ = F_avg Δt)',
+            tagline: 'Teorema Impuls-Momentum (I⃗ = Δp = F_avg Δt)',
             realPhoto: {
               url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Crash-test-with-airbag-and-safty-belt.jpg?width=480',
               caption: 'Uji tabrak kendaraan nyata dengan airbag: memperpanjang selang waktu kontak Δt untuk menekan gaya rata-rata F_avg dan melindungi penumpang.'
@@ -470,7 +470,7 @@
             conceptTitle: 'Sistem Tak-Terisolasi & Teorema Impuls-Momentum',
             conceptHtml: `
               <p>Jika gaya eksternal neto bekerja pada sistem selama selang waktu <strong>Δt = t_f - t_i</strong>, sistem bersifat <em>tak-terisolasi</em> dan momentumnya berubah sebesar <strong>impuls I⃗</strong>:</p>
-              <p class="font-semibold text-terracotta-700">I⃗ = ∫ F⃗ dt = (ΣF⃗)_avg Δt = Δp⃗ = p⃗_f - p⃗_i</p>
+              <p class="font-semibold text-terracotta-700">I⃗ = ∫ F dt = (ΣF)_avg Δt = Δp = p_f - p_i</p>
               <p>Secara geometris, besar impuls adalah <strong>luas daerah di bawah kurva Gaya terhadap Waktu F(t)</strong>. Dalam pendekatan impulsif, gaya kontak benturan jauh lebih besar daripada gaya gesek jalan atau hambatan udara.</p>
             `
           },
@@ -679,7 +679,7 @@
             ],
             conceptTitle: 'Propulsi Roket & Sistem Massa Berubah',
             conceptHtml: `
-              <p>Persamaan <em>ΣF⃗ = m a⃗</em> tidak berlaku langsung ketika massa benda berubah. Dengan menerapkan kekekalan momentum pada sistem terisolasi (roket bermassa <strong>M</strong> + gas buang <strong>Δm</strong>), diperoleh <strong>M dv = -v_e dM</strong>.</p>
+              <p>Persamaan <em>ΣF = m a⃗</em> tidak berlaku langsung ketika massa benda berubah. Dengan menerapkan kekekalan momentum pada sistem terisolasi (roket bermassa <strong>M</strong> + gas buang <strong>Δm</strong>), diperoleh <strong>M dv = -v_e dM</strong>.</p>
               <p>Integrasi dari massa awal <strong>M_i</strong> ke massa akhir <strong>M_f</strong> menghasilkan pertambahan kelajuan roket: <strong>v_f - v_i = v_e ln(M_i / M_f)</strong>, dengan gaya dorong mesin sebesar <strong>Thrust = |v_e (dM/dt)|</strong>.</p>
             `
           }
@@ -2980,7 +2980,7 @@
         const p2x = p.m2 * p.v2 * Math.cos(rad);
         const v1f = -(p2x / p.m1);
         fHtml = `
-          <div>p⃗_tot,i = p⃗_tot,f = 0</div>
+          <div>p_tot,i = p_tot,f = 0</div>
           <div>m₁ v₁f + m₂ v₂f cos θ = 0</div>
           <div class="text-terracotta-700 font-bold">v₁f = -(${p.m2} / ${p.m1}) × ${p.v2} × cos(${p.angle}°) = ${v1f.toFixed(3)} m/s</div>
         `;
